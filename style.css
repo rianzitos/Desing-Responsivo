@@ -1,0 +1,429 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+
+}
+
+#header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F5E6D3;
+    height: 12vh;
+    font-family: sans-serif;
+    border-bottom: 7px solid #C68642;
+}
+
+.icone {
+    justify-self: start;
+    font-size: 250%;
+    margin-left: 20px;
+}
+
+
+.icone:hover {
+    cursor: pointer;
+}
+
+#logo {
+    width: 21%
+}
+
+
+#menu {
+    display: flex;
+    font-size: 85%;
+    font-weight: bold;
+    gap: 50px;
+    align-items: center;
+    color: #4B2E2B;
+    list-style: none;
+    justify-self: end;
+    margin-right: 20px;
+}
+
+#menu a {
+    text-decoration: none;
+    color: #4B2E2B;
+    font-weight: bold;
+}
+
+.hero {
+    background: linear-gradient(to right,
+            rgba(0, 0, 0, 0.7),
+            /* escuro na esquerda */
+            rgba(0, 0, 0, 0)
+            /* transparente na direita */
+        ),
+        url("img/chocolate_cake_high_res.png");
+
+    background-size: cover;
+    height: 90vh;
+}
+
+#iconeCacau {
+    width: 6%;
+}
+
+
+.hero {
+    display: flex;
+    align-items: center;
+    padding: 60px 48px;
+    gap: 40px;
+    width: 100%;
+}
+
+.hero-text {
+    margin-left: 5%;
+    width: 28%;
+}
+
+.hero-badge {
+    color: #C68642;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 4%;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(28px, 4vw, 48px);
+    color: #fff;
+    line-height: 1.15;
+    margin-bottom: 12px;
+    font-weight: bold;
+    font-family: 'Playfair Display', sans-serif;
+}
+
+.hero h1 span {
+    color: #C68642;
+}
+
+.hero-desc {
+    color: #c9b8a8;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+    width: 53%;
+    font-family: sans-serif;
+}
+
+.btn-hero {
+    background: #C68642;
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 10%;
+    width: 55%;
+    cursor: pointer;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    transition: 0.5s ease;
+}
+
+.btn-hero:hover {
+    background: #6b4420;
+    transition: 0.5s ease;
+}
+
+.btn-hero p {
+    margin-left: 10%;
+}
+
+.iconeSeta {
+    margin-left: 16%;
+    font-size: 120%;
+}
+
+
+
+
+#container-footer {
+    border: none;
+    background-color: #40241c;
+    padding: 6vh;
+    color: #F5E6D3;
+    text-align: center;
+    font-weight: bold;
+    font-size: 120%;
+}
+
+
+#imagem {
+    width: 80%;
+    height: 80%;
+    border-radius: 15px;
+}
+
+/* Cor: #f4ece4 */
+
+/* ── Section ── */
+.cardapio {
+    display: flex;
+    gap: 20px;
+    padding: 40px 60px;
+    background-color: #f4ece4;
+}
+
+/* ── Cada card ── */
+.container {
+    flex: 1;
+    display: flex;
+    /* imagem + texto lado a lado */
+    flex-direction: row;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #fbf6f1;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 3);
+}
+
+/* ── Lado da imagem ── */
+.card-image {
+    width: 48%;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+/* ── Lado do texto ── */
+.card-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 24px 20px;
+    gap: 10px;
+}
+
+.card-icon img {
+    width: 35%;
+}
+
+.card-icon {
+    height: auto;
+    width: 100%;
+}
+
+.card-content h2 {
+    font-size: 300%;
+    color: #402825;
+}
+
+.card-divider {
+    width: 15%;
+    height: 0.5%;
+    background: #C68642;
+    border-radius: 2px;
+}
+
+.card-content p {
+    font-size: 1.10rem;
+    color: #4B2E2B;
+    line-height: 1.6;
+    font-family: sans-serif;
+    width: 60%;
+}
+
+.btn-card {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    width: fit-content;
+    padding: 4% 9%;
+    background: #C68642;
+    color: #fff;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background 0.2s;
+    transition: 0.5s ease;
+}
+
+.btn-card:hover {
+    background: #6b4420;
+    transition: 0.5s ease;
+}
+
+.banner-cafe {
+    background: linear-gradient(to right,
+            rgba(0, 0, 0, 0),
+            /* escuro na esquerda */
+            rgba(0, 0, 0, 0.8)
+            /* transparente na direita */
+        ),
+        url("img/coffee_and_cupcake_high_res.png");
+
+    background-size: cover;
+    height: 75vh;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+    /* texto à direita */
+    padding: 40px 80px;
+}
+
+.banner-content {
+    display: flex;
+    flex-direction: column;
+    margin-top: 4%;
+}
+
+.banner-badge {
+    font-size: 1rem;
+    font-weight: bold;
+    /* font-family: sans-serif; */
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #C68642;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.banner-content h2 {
+    font-size: 3.7rem;
+    color: #F5E6D3;
+    line-height: 1.2;
+    margin-top: 10%;
+}
+
+.banner-content h2 span {
+    color: #C68642;
+    /* laranja dourado igual ao design */
+}
+
+.banner-desc {
+    font-size: 1.3rem;
+    color: #d4b99a;
+    line-height: 1.6;
+    margin-top: 10%;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+.itens {
+    height: 85vh;
+    background-color: #f4ece4;
+}
+
+#itensCacau {
+    width: 2%;
+}
+
+.itens-titulo {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1%;
+    color: #8d5c27;
+    padding: 1%;
+    font-family: sans-serif;
+    letter-spacing: 5%;
+}
+
+.item-image img {
+    width: 100%;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.itemContent {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+
+}
+
+.containerItem {
+    border: none;
+    border-radius: 20px;
+    width: 30%;
+    height: 60vh;
+    background-color: #fbf6f1;
+    box-shadow: 0 1px 12px rgba(0, 0, 0, 3);
+    margin-top: 1%;
+}
+
+.itemTitu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.itemTitu h2 {
+    margin-left: 5%;
+    color: #6b4420;
+}
+
+.coracao {
+    margin-right: 5%;
+    color: #A0522D;
+    font-size: 150%;
+    margin-top: 3%;
+}
+
+.itemDesc {
+    margin-left: 5%;
+    width: 65%;
+    color: #6b4420;
+    font-family: sans-serif;
+    font-size: 0.80rem;
+}
+
+.preco {
+    margin-left: 5%;
+    margin-top: 10%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.preco h2 {
+    color: #A0522D;
+}
+
+.butCar {
+    border-radius: 20px;
+    border: none;
+    background-color: #C68642;
+    margin-right: 8%;
+    padding: 10px 17px;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.butCar:hover {
+    background-color: #6b4420;
+    transition: 0.5s ease;
+}
+
+.carrinho {
+    font-size: 150%;
+    color: #fbf6f1;
+}
