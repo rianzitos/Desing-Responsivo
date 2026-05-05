@@ -68,7 +68,7 @@ body {
 }
 
 #iconeCacau {
-    width: 6%;
+    width: 5%;
 }
 
 
@@ -83,11 +83,13 @@ body {
 .hero-text {
     margin-left: 5%;
     width: 28%;
+    margin-bottom: 10%;
 }
 
 .hero-badge {
     color: #C68642;
-    font-size: 12px;
+    width: 150%;
+    font-size: 1.20rem;
     letter-spacing: 2px;
     text-transform: uppercase;
     margin-bottom: 16px;
@@ -97,9 +99,15 @@ body {
     font-weight: bold;
 }
 
+.coracaoHero {
+    color: #C68642;
+    font-size: 3.5rem;
+}
+
 .hero h1 {
-    font-size: clamp(28px, 4vw, 48px);
-    color: #fff;
+    font-size: 3.5rem;
+    color: #F5E6D3;
+    width: 130%;
     line-height: 1.15;
     margin-bottom: 12px;
     font-weight: bold;
@@ -112,10 +120,10 @@ body {
 
 .hero-desc {
     color: #c9b8a8;
-    font-size: 15px;
+    font-size: 1.2rem;
     line-height: 1.7;
     margin-bottom: 28px;
-    width: 53%;
+    width: 75%;
     font-family: sans-serif;
 }
 
@@ -426,4 +434,376 @@ body {
 .carrinho {
     font-size: 150%;
     color: #fbf6f1;
+}
+
+/* =============================================
+   MEDIA QUERIES RESPONSIVO
+   ============================================= */
+
+/* ──────────────────────────────────────────────
+   TABLET  (até 1024px)
+────────────────────────────────────────────── */
+@media (max-width: 1024px) {
+
+    /* Header */
+    #header {
+        height: auto;
+        padding: 12px 20px;
+    }
+
+    #logo {
+        width: 30%;
+    }
+
+    #menu {
+        gap: 24px;
+        font-size: 78%;
+    }
+
+    /* Hero */
+    .hero {
+        padding: 40px 32px;
+        height: auto;
+        min-height: 75vh;
+    }
+
+    .hero-text {
+        width: 55%;
+        margin-left: 2%;
+        margin-bottom: 5%;
+    }
+
+    .hero-badge {
+        font-size: 1rem;
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 2.6rem;
+        width: 120%;
+    }
+
+    .hero-desc {
+        width: 90%;
+    }
+
+    .btn-hero {
+        width: 65%;
+    }
+
+    /* Cardápio */
+    .cardapio {
+        flex-direction: column;
+        padding: 30px 32px;
+        gap: 24px;
+    }
+
+    .card-content h2 {
+        font-size: 200%;
+    }
+
+    .card-content p {
+        width: 85%;
+    }
+
+    /* Banner */
+    .banner-cafe {
+        padding: 40px 40px;
+        height: 60vh;
+    }
+
+    .banner-content h2 {
+        font-size: 2.8rem;
+    }
+
+    /* Itens mais vendidos */
+    .itens {
+        height: auto;
+        padding-bottom: 40px;
+    }
+
+    #itensCacau {
+        width: 3%;
+    }
+
+    .itemContent {
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 0 24px;
+        justify-content: center;
+    }
+
+    .containerItem {
+        width: 45%;
+        height: auto;
+        min-height: 380px;
+    }
+
+    .preco {
+        margin-top: 5%;
+        margin-bottom: 5%;
+    }
+}
+
+
+/* ──────────────────────────────────────────────
+   MOBILE  (até 768px)
+────────────────────────────────────────────── */
+@media (max-width: 768px) {
+
+    /* Header */
+    #header {
+        flex-direction: column;
+        align-items: center;
+        padding: 14px 16px;
+        height: auto;
+        gap: 12px;
+    }
+
+    #logo {
+        width: 55%;
+    }
+
+    #menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+        font-size: 75%;
+        margin-right: 0;
+        text-align: center;
+    }
+
+    .icone {
+        margin-left: 0;
+        font-size: 200%;
+    }
+
+    /* Hero */
+    .hero {
+        background: linear-gradient(to bottom,
+                rgba(0, 0, 0, 0.75),
+                rgba(0, 0, 0, 0.35)
+            ),
+            url("img/chocolate_cake_high_res.png");
+        background-size: cover;
+        background-position: center;
+        padding: 40px 20px;
+        height: auto;
+        min-height: 88vh;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .hero-text {
+        width: 100%;
+        margin-left: 0;
+        margin-bottom: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-badge {
+        justify-content: center;
+        font-size: 0.85rem;
+        width: 100%;
+    }
+
+    #iconeCacau {
+        width: 20px;
+    }
+
+    .hero h1 {
+        font-size: clamp(24px, 7vw, 36px);
+        width: 100%;
+    }
+
+    .coracaoHero {
+        font-size: 2.2rem;
+    }
+
+    .hero-desc {
+        width: 90%;
+        text-align: center;
+        font-size: 1rem;
+    }
+
+    .btn-hero {
+        width: 72%;
+        justify-content: center;
+    }
+
+    .btn-hero p {
+        margin-left: 0;
+    }
+
+    .iconeSeta {
+        margin-left: 8px;
+    }
+
+    /* Cardápio */
+    .cardapio {
+        flex-direction: column;
+        padding: 24px 16px;
+        gap: 20px;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .card-image {
+        width: 100%;
+        height: 220px;
+    }
+
+    .card-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .card-content {
+        padding: 20px 16px;
+        align-items: flex-start;
+    }
+
+    .card-content h2 {
+        font-size: 180%;
+    }
+
+    .card-content p {
+        width: 100%;
+    }
+
+    .card-icon img {
+        width: 20%;
+    }
+
+    /* Banner */
+    .banner-cafe {
+        background: linear-gradient(to bottom,
+                rgba(0, 0, 0, 0.1),
+                rgba(0, 0, 0, 0.88)
+            ),
+            url("img/coffee_and_cupcake_high_res.png");
+        background-size: cover;
+        background-position: center;
+        height: auto;
+        min-height: 65vh;
+        justify-content: flex-end;
+        align-items: flex-end;
+        padding: 30px 24px;
+    }
+
+    .banner-content {
+        margin-top: 0;
+        width: 100%;
+    }
+
+    .banner-content h2 {
+        font-size: 2rem;
+        margin-top: 14px;
+    }
+
+    .banner-desc {
+        font-size: 1rem;
+        margin-top: 14px;
+    }
+
+    /* Itens mais vendidos */
+    .itens {
+        height: auto;
+        padding-bottom: 40px;
+    }
+
+    .itens-titulo {
+        padding: 20px 16px 10px;
+        gap: 2%;
+    }
+
+    #itensCacau {
+        width: 24px;
+    }
+
+    .itemContent {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 16px;
+        gap: 20px;
+    }
+
+    .containerItem {
+        width: 100%;
+        height: auto;
+    }
+
+    .item-image img {
+        width: 100%;
+        max-height: 210px;
+        object-fit: cover;
+    }
+
+    .itemTitu h2 {
+        font-size: 1.1rem;
+        margin-top: 8px;
+    }
+
+    .itemDesc {
+        width: 85%;
+        font-size: 0.85rem;
+        margin-top: 6px;
+    }
+
+    .preco {
+        margin-top: 12px;
+        margin-bottom: 14px;
+        align-items: center;
+    }
+
+    .preco h2 {
+        font-size: 1.2rem;
+    }
+
+    /* Footer */
+    #container-footer {
+        font-size: 90%;
+        padding: 4vh 5vw;
+        line-height: 1.7;
+    }
+}
+
+
+/* ──────────────────────────────────────────────
+   MOBILE PEQUENO  (até 480px)
+────────────────────────────────────────────── */
+@media (max-width: 480px) {
+
+    #logo {
+        width: 70%;
+    }
+
+    .hero h1 {
+        font-size: clamp(20px, 8vw, 28px);
+    }
+
+    .coracaoHero {
+        font-size: 1.8rem;
+    }
+
+    .btn-hero {
+        width: 88%;
+    }
+
+    .banner-content h2 {
+        font-size: 1.7rem;
+    }
+
+    .card-content h2 {
+        font-size: 155%;
+    }
+
+    #container-footer {
+        font-size: 78%;
+    }
 }
